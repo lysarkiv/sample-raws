@@ -10,6 +10,9 @@ against `SHA256SUMS`, and use them as fixtures.
   under CC0 1.0, with RawDB's set records (`*-rawdb-set.json`) and the
   published sizes and SHA-256s. See [`rawdb/README.md`](rawdb/README.md) for
   where each file comes from.
+- `photos/`: twelve Fujifilm XF10 photos under CC0 1.0, attached to the
+  `photos-1` release rather than kept in git. See
+  [`photos/README.md`](photos/README.md).
 
 ## Adding photos
 
