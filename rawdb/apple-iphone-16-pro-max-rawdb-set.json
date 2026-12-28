@@ -1,0 +1,23 @@
+{
+  "maker": "Apple",
+  "model": "iPhone 16 Pro Max",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:27:52Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "raw_modes": [
+      {
+        "path": "raw_modes/Apple_iPhone16_pro_max_ljpeg_by_procam.dng",
+        "category": "raw_modes",
+        "extension": "dng",
+        "size": 10218436,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "5a65e5bf3d68e336e1ea98a2ee0828c7e9c0805d03f8c6aea7c8f9c070e79b03",
+        "tags": []
+      }
+    ]
+  }
+}

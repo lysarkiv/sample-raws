@@ -1,0 +1,53 @@
+{
+  "maker": "Canon",
+  "model": "EOS 5D Mark II",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:27:53Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "raw_modes": [
+      {
+        "path": "raw_modes/Canon EOS 5D Mark II_ISO_100_RAW.CR2",
+        "category": "raw_modes",
+        "extension": "cr2",
+        "size": 29077314,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "81c5ee6da45c4e22584c5344807ac32e2c9ba82ad274486ba64745ef8dd4f69c",
+        "tags": []
+      },
+      {
+        "path": "raw_modes/Canon EOS 5D Mark II_ISO_800_RAW.CR2",
+        "category": "raw_modes",
+        "extension": "cr2",
+        "size": 27110065,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+        "tags": []
+      },
+      {
+        "path": "raw_modes/Canon EOS 5D Mark II_ISO_800_mRAW.CR2",
+        "category": "raw_modes",
+        "extension": "cr2",
+        "size": 15445115,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "acadf73d760b1f311f18f473b859e262ef3ba1513b3360f02675c38dcadba80b",
+        "tags": []
+      },
+      {
+        "path": "raw_modes/Canon EOS 5D Mark II_ISO_800_sRAW.CR2",
+        "category": "raw_modes",
+        "extension": "cr2",
+        "size": 11425647,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "e8a31e7dfa7d5739f26da1049b1bbe78982d25004e0e857209f32d2e308c4a0c",
+        "tags": []
+      }
+    ]
+  }
+}

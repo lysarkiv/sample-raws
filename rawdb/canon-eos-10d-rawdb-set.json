@@ -1,0 +1,43 @@
+{
+  "maker": "Canon",
+  "model": "EOS 10D",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:27:52Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "raw_modes": [
+      {
+        "path": "raw_modes/Canon EOS 10D_ISO_100_DecoderTableNum2.CRW",
+        "category": "raw_modes",
+        "extension": "crw",
+        "size": 10822040,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "e879c94afdc64dabc88b01ce2d02628aa225259303ec71dd61f7fb0322bfea2d",
+        "tags": []
+      },
+      {
+        "path": "raw_modes/Canon EOS 10D_ISO_200_DecoderTableNum2.CRW",
+        "category": "raw_modes",
+        "extension": "crw",
+        "size": 10583702,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "58144118854657df5cd2185df40fecf6b665fc6754fef0416c2f222b68b025c6",
+        "tags": []
+      },
+      {
+        "path": "raw_modes/EOS 10D.CRW",
+        "category": "raw_modes",
+        "extension": "crw",
+        "size": 7787330,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "b0730eb3a67cc2281a32e0b2ee104199246928d954a68b7e5b72366514c73d02",
+        "tags": []
+      }
+    ]
+  }
+}

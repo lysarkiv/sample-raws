@@ -1,0 +1,35 @@
+{
+  "maker": "Pentax",
+  "model": "K10D",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:28:41Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "dng": [
+      {
+        "path": "dng/PENTAX K10D_RAW_ISO_100.DNG",
+        "category": "dng",
+        "extension": "dng",
+        "size": 16913175,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "e7ea961edfea725ad2753f261d20da5e6addd5d641e5bcbc373999710f27941f",
+        "tags": []
+      }
+    ],
+    "raw_modes": [
+      {
+        "path": "raw_modes/PENTAX K10D_RAW_ISO_100.PEF",
+        "category": "raw_modes",
+        "extension": "pef",
+        "size": 9561139,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "e35ae4154a468be3154f5f462e884ba5941f010d3e8f23d347fbec14809f44d3",
+        "tags": []
+      }
+    ]
+  }
+}

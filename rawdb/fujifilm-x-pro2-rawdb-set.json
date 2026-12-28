@@ -1,0 +1,35 @@
+{
+  "maker": "Fujifilm",
+  "model": "X-Pro2",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:28:20Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "compressed": [
+      {
+        "path": "compressed/X-Pro2_ISO_500_Bitdepth_14_26 MiB.RAF",
+        "category": "compressed",
+        "extension": "raf",
+        "size": 26801696,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "9502fddca2d32341999e52c9aa7f5f47b32a03468b26b8fe54880c72a496cf5a",
+        "tags": []
+      }
+    ],
+    "raw_modes": [
+      {
+        "path": "raw_modes/X-Pro2_ISO_500_Bitdepth_14_48 MiB.RAF",
+        "category": "raw_modes",
+        "extension": "raf",
+        "size": 50622976,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "8cc12566e5c0fc676b713bb1612ce0510d47b1dc691e9a5a0bcf3799ad9b8af1",
+        "tags": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "maker": "Nikon",
+  "model": "Z 50",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:28:29Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "raw_modes": [
+      {
+        "path": "raw_modes/NIKON Z 50_Large_ISO_250_12bits_Lossless.NEF",
+        "category": "raw_modes",
+        "extension": "nef",
+        "size": 26472394,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "b25081cf9adcd51fec020b6d227ff094bc0327cbd26d76bad7e1dee3fb4c034a",
+        "tags": [
+          "12bits",
+          "lossless"
+        ]
+      },
+      {
+        "path": "raw_modes/NIKON Z 50_Large_ISO_250_14bits_Lossless.NEF",
+        "category": "raw_modes",
+        "extension": "nef",
+        "size": 31261568,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "5e93735923229117abee2779d81f114f180f361e8ae553c9dd9bdaaedb0d9e02",
+        "tags": [
+          "14bits",
+          "lossless"
+        ]
+      }
+    ]
+  }
+}

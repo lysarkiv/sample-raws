@@ -1,0 +1,35 @@
+{
+  "maker": "Fujifilm",
+  "model": "GFX 50R",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:28:13Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "compressed": [
+      {
+        "path": "compressed/GFX 50R_ISO_100_Bitdepth_14_50 MiB.RAF",
+        "category": "compressed",
+        "extension": "raf",
+        "size": 52148704,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "35109fc20a849026c43c47674902431ef5a2d54b09b616995263dc75df17912f",
+        "tags": []
+      }
+    ],
+    "raw_modes": [
+      {
+        "path": "raw_modes/GFX 50R_ISO_100_Bitdepth_14_112 MiB.RAF",
+        "category": "raw_modes",
+        "extension": "raf",
+        "size": 117050880,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "9d0570010a36fda60823de10837c47b39d7693ad8a87e531c859cfe411e41172",
+        "tags": []
+      }
+    ]
+  }
+}

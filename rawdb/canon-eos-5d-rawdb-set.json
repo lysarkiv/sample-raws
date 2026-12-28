@@ -1,0 +1,23 @@
+{
+  "maker": "Canon",
+  "model": "EOS 5D",
+  "license": "CC0 1.0",
+  "notes": null,
+  "uploaded_at": "2026-05-23T19:27:53Z",
+  "uploaded_by": null,
+  "special": false,
+  "categories": {
+    "raw_modes": [
+      {
+        "path": "raw_modes/Canon EOS 5D_ISO_400.CR2",
+        "category": "raw_modes",
+        "extension": "cr2",
+        "size": 12841893,
+        "license": "CC0 1.0",
+        "notes": null,
+        "sha256": "b30089172973388d03e192a14a63f750e22914dfc01db5713b6b3bce3c9baeee",
+        "tags": []
+      }
+    ]
+  }
+}
